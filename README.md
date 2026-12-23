@@ -1,5 +1,17 @@
 # 需求转技术开发规范 · v1.26.0 三字段版
 
+## Claude Code
+
+```text
+/plugin install requirement-to-sdd-test --marketplace hanxu2020/requirement-to-sdd
+```
+
+[Claude / Codex 通用安装包](downloads/Claude-Codex-v1.26.0.zip) · [Claude Code 离线插件](downloads/Claude-Code-plugin-v1.26.0.zip)
+
+通用包将版本保留在正文，入口只使用 name 和 description。完整校验需要 PowerShell 7、Python 3.10+ 和 jsonschema 4。仅支持对话的环境可起草文档，脚本校验需回到本地完成。
+
+## 原始三字段版本
+
 [下载安装包](https://github.com/hanxu2020/requirement-to-sdd/raw/v1.26.0/downloads/requirement-to-sdd-test-v1.26.0.zip)
 
 解压后将包含 SKILL.md 的 requirement-to-sdd-test 文件夹放入对应平台的 skills 目录。入口元数据保留 name、description、version。新版要求每份 PRD 内联 A–K 附录，并独立校验原话、接口和验收引用。运行 scripts/check_ready.py 需 Python 3.10+ 和 jsonschema 4。

@@ -1,7 +1,6 @@
 ---
 name: requirement-to-sdd-test
-description: Turn vague requirements into a Technical Development Specification (SDD) through five stages: requirement structuring, logic validation, PRD writing, PRD review, and SDD generation, with review, rollback and version control.
-version: 1.26.0
+description: "Turn product requirements into a PRD and SDD through requirement structuring, logic validation, PRD writing, review and technical specification generation. 用于需求梳理、业务逻辑校验、PRD 编写与评审、生成技术开发规格说明书。"
 ---
 
 ## v1.26.0
