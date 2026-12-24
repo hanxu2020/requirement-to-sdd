@@ -153,4 +153,4 @@ v1.26.0 以 references/prd-ready.md 的跨文档一致性要求为准。新交�
 
 ## 支持项目
 
-我已入驻[爱发电（問洛）](https://afdian.com/a/reqtosdd)。欢迎关注我的需求分析与 PRD、SDD 实战分享。开源技能可继续免费使用。
+我已入驻[爱发电（問洛）](https://afdian.com/a/reqtosdd)。欢迎关注我的需求分析与 PRD、SDD 实战分享。技能安装包目前限时免费。
